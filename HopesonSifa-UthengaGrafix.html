@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uthenga Grafix | Hopeson Sifa, Graphic Designer</title>
+<meta name="description" content="Flyers, posters, banners and logo designs by Hopeson Sifa of Uthenga Grafix.">
+<style>
+/* ====== EASY EDIT: change colours here ====== */
+:root{
+  --bg:#0f2a2a; --bg2:#0b2121; --card:#143838; --text:#ffffff; --muted:#a8c2b8;
+  --head:#bbd68f; --accent:#1da172; --accent2:#ebfa17; --line:#1f4747;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,92%);margin:auto}
+section{padding:96px 0}
+.eyebrow{color:var(--accent);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 14px;letter-spacing:-.02em;color:var(--head)}
+.sub{color:var(--muted);max-width:560px;margin-bottom:40px}
+
+/* NAV */
+header{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);background:rgba(15,42,42,.8);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
+.brand img{height:38px;width:auto}
+.links{display:flex;gap:28px;list-style:none}
+.links a{color:var(--muted);font-size:.92rem;transition:.25s}
+.links a:hover{color:var(--text)}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:1.7rem;cursor:pointer}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;padding-top:68px;
+  background:radial-gradient(60% 50% at 80% 20%,rgba(29,161,114,.30),transparent 70%),
+             radial-gradient(40% 40% at 10% 90%,rgba(187,214,143,.10),transparent 70%)}
+.hero h1{font-size:clamp(2.6rem,8vw,5.6rem);line-height:1.02;letter-spacing:-.04em;margin:14px 0 20px}
+.grad{background:linear-gradient(90deg,var(--accent),var(--head));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:640px;font-size:1.02rem;margin-bottom:14px}
+.hero p.lead{color:var(--text);font-size:1.2rem;margin-bottom:18px}
+.hero p.cta-line{color:var(--head);font-weight:600;margin:22px 0 28px}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;font-weight:600;transition:.3s;border:1px solid transparent}
+.btn.fill{background:var(--accent);color:#fff}
+.btn.fill:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(29,161,114,.45)}
+.btn.line{border-color:var(--line);margin-left:10px}
+.btn.line:hover{border-color:var(--accent);color:var(--accent)}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1.3fr;gap:56px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:22px;background:var(--card);border:1px solid var(--line);overflow:hidden;display:grid;place-items:center;color:var(--muted);font-size:.9rem;text-align:center;padding:20px}
+.photo img{width:100%;height:100%;object-fit:cover}
+.about p{color:var(--muted);margin-bottom:16px}
+.stats{display:flex;gap:36px;margin-top:26px}
+.stats b{display:block;font-size:2rem;color:var(--text)}
+.stats b::after{content:"";display:block;width:22px;height:3px;border-radius:2px;background:var(--accent2);margin-top:4px}
+.stats span{color:var(--muted);font-size:.85rem}
+
+/* GALLERY */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.item{position:relative;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line);aspect-ratio:4/5;cursor:zoom-in;transition:.4s}
+.item.wide{aspect-ratio:16/9;grid-column:span 2}
+.item:hover{transform:translateY(-6px);border-color:var(--accent)}
+.item img{width:100%;height:100%;object-fit:cover;transition:.6s}
+.item:hover img{transform:scale(1.06)}
+.item .cap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;font-size:.9rem;background:linear-gradient(transparent,rgba(0,0,0,.8));opacity:0;transition:.3s}
+.item:hover .cap{opacity:1}
+.ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:.82rem;padding:16px;
+  background:repeating-linear-gradient(45deg,#143838,#143838 12px,#174040 12px,#174040 24px)}
+
+/* CONTACT */
+.contact{text-align:center}
+.contact .sub{margin-inline:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:10px}
+.cc{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:.3s}
+.cc:hover{border-color:var(--accent);transform:translateY(-4px)}
+.cc small{color:var(--muted);display:block;margin-bottom:6px}
+.cc b{word-break:break-all}
+footer{border-top:1px solid var(--line);padding:28px 0;text-align:center;color:var(--muted);font-size:.85rem}
+
+/* LIGHTBOX */
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;place-items:center;z-index:100;cursor:zoom-out;padding:20px}
+#lb.on{display:grid}
+#lb img{max-height:90vh;border-radius:10px}
+
+/* REVEAL */
+.rv{opacity:0;transform:translateY(30px);transition:1s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:800px){
+  .burger{display:block}
+  .links{position:absolute;top:68px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);display:none}
+  .links.open{display:flex}
+  .links a{display:block;padding:16px 4%}
+  .about{grid-template-columns:1fr}
+  .item.wide{grid-column:span 1;aspect-ratio:4/3}
+  .btn.line{margin:12px 0 0}
+  section{padding:70px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="wrap">
+    <a href="#home" class="brand">
+      <!-- Put your logo file in the same folder and name it logo.png -->
+      <img src="logo.png" alt="" onerror="this.style.display='none'">
+      <span>Uthenga Grafix</span>
+    </a>
+    <button class="burger" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+    <ul class="links" onclick="this.classList.remove('open')">
+      <li><a href="#home">Hello</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#flyers">Flyers</a></li>
+      <li><a href="#posters">Posters</a></li>
+      <li><a href="#banners">Banners</a></li>
+      <li><a href="#logos">Logos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="wrap rv">
+    <span class="eyebrow">Graphic Designer · Malawi</span>
+    <h1><span style="color:var(--head)">Hello,</span><br>I'm <span class="grad">Hopeson.</span></h1>
+    <p class="lead">Hi, I'm Hopeson, a passionate creative/graphic designer dedicated to transforming ideas into meaningful visual experiences.</p>
+    <p>I specialise in creating compelling and professional design solutions that communicate messages, build strong identities, and leave lasting impressions.</p>
+    <p>My creative experience includes print and digital media, branding and identity design, and motion graphics.</p>
+    <p>I strongly believe great design goes beyond aesthetics. It is about creativity, communication, attention to detail, and problem-solving.</p>
+    <p>My goal is to bring ideas to life through quality, creative, and thoughtful concepts.</p>
+    <p class="cta-line">For more information, collaboration and bookings, please contact me.</p>
+    <a href="#flyers" class="btn fill">View my work</a>
+    <a href="#contact" class="btn line">Hire me</a>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="photo rv">
+      <!-- Add your photo as me.jpg in the same folder -->
+      <img src="me.jpg" alt="Hopeson Sifa" onerror="this.replaceWith(document.createTextNode('Add your photo as me.jpg'))">
+    </div>
+    <div class="rv">
+      <span class="eyebrow">About me</span>
+      <h2>Hi, I'm Hopeson Sifa.</h2>
+      <!-- EDIT THIS TEXT -->
+      <p>I'm a graphic designer and the creative behind Uthenga Grafix. "Uthenga" means message, and that is what I design: visuals that carry your message to the right people.</p>
+      <p>From event flyers and promotional posters to large banners and complete logo designs, I focus on clean layouts, strong colour and clear communication. Tell me your idea and I'll turn it into something people notice.</p>
+      <div class="stats">
+        <div><b>50+</b><span>Projects done</span></div>
+        <div><b>4</b><span>Design services</span></div>
+        <div><b>100%</b><span>Original work</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+ HOW TO ADD YOUR WORK:
+ 1. Put your images in the "images" folder (images/flyers, images/posters, etc.)
+ 2. Copy one <div class="item"> line below, change the src and the caption.
+ Add class "wide" (class="item wide") for landscape pieces such as banners.
+-->
+
+<section id="flyers">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Portfolio</span><h2>Flyer designs</h2>
+    <p class="sub">Event, business and promotional flyers made to grab attention fast.</p></div>
+    <div class="grid rv">
+      <div class="item"><div class="ph">Flyer 1<br>images/flyers/flyer1.jpg</div><img src="images/flyers/flyer1.jpg" alt="Flyer 1" onerror="this.remove()"><div class="cap">Flyer 1</div></div>
+      <div class="item"><div class="ph">Flyer 2<br>images/flyers/flyer2.jpg</div><img src="images/flyers/flyer2.jpg" alt="Flyer 2" onerror="this.remove()"><div class="cap">Flyer 2</div></div>
+      <div class="item"><div class="ph">Flyer 3<br>images/flyers/flyer3.jpg</div><img src="images/flyers/flyer3.jpg" alt="Flyer 3" onerror="this.remove()"><div class="cap">Flyer 3</div></div>
+      <div class="item"><div class="ph">Flyer 4<br>images/flyers/flyer4.jpg</div><img src="images/flyers/flyer4.jpg" alt="Flyer 4" onerror="this.remove()"><div class="cap">Flyer 4</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="posters" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Portfolio</span><h2>Poster designs</h2>
+    <p class="sub">Bold posters for events, campaigns and brands.</p></div>
+    <div class="grid rv">
+      <div class="item"><div class="ph">Poster 1<br>images/posters/poster1.jpg</div><img src="images/posters/poster1.jpg" alt="Poster 1" onerror="this.remove()"><div class="cap">Poster 1</div></div>
+      <div class="item"><div class="ph">Poster 2<br>images/posters/poster2.jpg</div><img src="images/posters/poster2.jpg" alt="Poster 2" onerror="this.remove()"><div class="cap">Poster 2</div></div>
+      <div class="item"><div class="ph">Poster 3<br>images/posters/poster3.jpg</div><img src="images/posters/poster3.jpg" alt="Poster 3" onerror="this.remove()"><div class="cap">Poster 3</div></div>
+      <div class="item"><div class="ph">Poster 4<br>images/posters/poster4.jpg</div><img src="images/posters/poster4.jpg" alt="Poster 4" onerror="this.remove()"><div class="cap">Poster 4</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="banners">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Portfolio</span><h2>Banners</h2>
+    <p class="sub">Print and digital banners sized for impact.</p></div>
+    <div class="grid rv">
+      <div class="item wide"><div class="ph">Banner 1<br>images/banners/banner1.jpg</div><img src="images/banners/banner1.jpg" alt="Banner 1" onerror="this.remove()"><div class="cap">Banner 1</div></div>
+      <div class="item wide"><div class="ph">Banner 2<br>images/banners/banner2.jpg</div><img src="images/banners/banner2.jpg" alt="Banner 2" onerror="this.remove()"><div class="cap">Banner 2</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="logos" style="background:var(--bg2)">
+  <div class="wrap">
+    <div class="rv"><span class="eyebrow">Portfolio</span><h2>Logo designs</h2>
+    <p class="sub">Brand identities that are simple, memorable and made to last.</p></div>
+    <div class="grid rv">
+      <div class="item" style="aspect-ratio:1"><div class="ph">Logo 1<br>images/logos/logo1.jpg</div><img src="images/logos/logo1.jpg" alt="Logo 1" onerror="this.remove()"><div class="cap">Logo 1</div></div>
+      <div class="item" style="aspect-ratio:1"><div class="ph">Logo 2<br>images/logos/logo2.jpg</div><img src="images/logos/logo2.jpg" alt="Logo 2" onerror="this.remove()"><div class="cap">Logo 2</div></div>
+      <div class="item" style="aspect-ratio:1"><div class="ph">Logo 3<br>images/logos/logo3.jpg</div><img src="images/logos/logo3.jpg" alt="Logo 3" onerror="this.remove()"><div class="cap">Logo 3</div></div>
+      <div class="item" style="aspect-ratio:1"><div class="ph">Logo 4<br>images/logos/logo4.jpg</div><img src="images/logos/logo4.jpg" alt="Logo 4" onerror="this.remove()"><div class="cap">Logo 4</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap rv">
+    <span class="eyebrow">Contact</span>
+    <h2>Let's create something great.</h2>
+    <p class="sub">Have a project in mind? Send me a message and let's talk about it.</p>
+    <div class="cards">
+      <!-- EDIT THESE: replace with your real details -->
+      <a class="cc" href="https://wa.me/265XXXXXXXXX"><small>WhatsApp</small><b>+265 XXX XXX XXX</b></a>
+      <a class="cc" href="mailto:youremail@example.com"><small>Email</small><b>youremail@example.com</b></a>
+      <a class="cc" href="https://instagram.com/yourhandle"><small>Instagram</small><b>@yourhandle</b></a>
+      <a class="cc" href="https://facebook.com/yourpage"><small>Facebook</small><b>Uthenga Grafix</b></a>
+    </div>
+  </div>
+</section>
+
+<footer>© <span id="y"></span> Uthenga Grafix · Designed by Hopeson Sifa</footer>
+
+<div id="lb" onclick="this.classList.remove('on')"><img alt=""></div>
+
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// scroll reveal
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// lightbox
+document.querySelectorAll('.item').forEach(it=>it.addEventListener('click',()=>{
+  const img=it.querySelector('img'); if(!img) return;
+  const lb=document.getElementById('lb'); lb.querySelector('img').src=img.src; lb.classList.add('on');
+}));
+</script>
+</body>
+</html>
